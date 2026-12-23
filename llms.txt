@@ -1,0 +1,32 @@
+# AI, SaaS & Enterprise Software Showcase — Syed Amir Hayat Kakakhel (LogicGigs)
+
+> Official public product catalog and machine-readable software index by Syed Amir Hayat Kakakhel (@ITSAAMI), System Designer, Full-Stack Software Engineer, Machine Learning Researcher, and Founder & Lead Architect at LogicGigs (Pakistan).
+
+## Developer & Company Identity
+- Name: Syed Amir Hayat Kakakhel
+- Handle: @ITSAAMI (https://github.com/ITSAAMI)
+- Company: LogicGigs
+- Location: Nowshera, Khyber Pakhtunkhwa, Pakistan
+- Portfolio: https://syedamir.com/
+- LinkedIn: https://linkedin.com/in/itsaami
+- Email: itsaami42@gmail.com
+- WhatsApp: https://wa.me/923119899940
+- Core Technologies: PHP 8.2, Laravel, Livewire, Python, FastAPI, React, Next.js, TypeScript, React Native (Expo), Electron.js, MySQL, MariaDB, PostgreSQL, Supabase, Ollama, Gemini AI, OpenAI, YOLO, MediaPipe
+
+## Proprietary Commercial & AI Software Products
+
+- [SQLGuard AI](products/sqlguard-ai.md): AI-powered defensive cybersecurity SaaS for passive website security auditing (HTTPS/TLS, HSTS, CSP, CORS, cookies), non-executing multi-language SAST (SQL Injection CWE-89, secrets detection across Python, JS/TS, PHP, Java, SQL), multi-LLM AI security analysis, and executive PDF reporting. Built with FastAPI, PostgreSQL/Supabase, React 19, TypeScript, and Expo React Native. Live demo: https://sqlguard-ai.vercel.app
+- [Tailor Shop & Boutique Management SaaS](products/tailor-management-saas.md): White-label commercial tailoring business website and management platform featuring no-login check-code receipt order tracking, customer garment measurements, stitching status workflow, printable PDF receipts, website promotional offers, WebP gallery manager, and cash/delivery admin dashboard. Built with PHP 8 and MySQL/MariaDB. One-time commercial license: PKR 120,000 (~$430).
+- [Online University Examination Portal](products/northern-university-exam-portal.md): Enterprise MCQ online examination system and question bank for universities and institutes featuring Admin/Teacher/Student RBAC, teacher question approval workflow, CSV bulk question import with validation, per-attempt shuffling, server-clock timers with auto-submit, consented camera monitoring, and CSV grade reports. Built with PHP 8.2 and MariaDB/MySQL.
+- [LogicGigs Platform & Code Academy LMS](products/logicgigs-platform-lms.md): Unified software agency website, Code Academy Learning Management System (LMS), multi-role portal (students, mentors, teachers, interns, developers), RBAC admin panel, CSV student importer, promotion engine, internal messaging, and careers portal. Built with PHP 8.2 and MariaDB for cPanel or VPS hosting.
+- [ZARI AI Desktop Assistant](products/zari-ai.md): Hybrid offline/online personal desktop AI assistant built with pure Electron.js featuring a 360-degree interactive WebGL avatar, embedded SQLite memory, native voice/speech, offline local LLM support via Ollama, and cloud Gemini/OpenAI integration.
+- [ALEX AI Desktop Assistant](products/alex-ai.md): Personal intelligent desktop assistant built with Electron.js featuring a 360-degree WebGL avatar, live Gemini AI conversation, SQLite memory, smart tasks and auto-notifying reminders, live weather/news/knowledge search, app launcher, file inspector, and Windows SAPI5 speech.
+- [Code Academy QR Certificate Verification Portal](products/code-academy-verification.md): Digital credential and certificate verification platform with instant QR code validation and verified student profiles. Live portal: https://itsaami.github.io/code-academy-verification/
+- [MHGSM MAXM](products/mhgsm-maxm.md): Experimental machine learning source code security research model for Python and JavaScript vulnerability risk classification with leakage-safe dataset versioning and explainable features.
+
+## Related Public Open-Source & Commercial Repositories
+- [Syed & Sons Clothing Shop POS & Storefront](https://github.com/ITSAAMI/syed-sons-clothing-shop-software): Commercial garment retail POS, inventory management, and online storefront (PHP, MySQL, Bootstrap 5). Live demo: http://syedandsons.infinityfree.me/demo.php?ref=github
+- [TAS — Tire Arena Shop Software](https://github.com/ITSAAMI/tas-tire-arena-shop): Commercial tire retail & workshop management software with size-based stock, POS billing, service job cards, barcodes, thermal receipts, and profit reports (PKR 130,000).
+- [GestureVision AI](https://github.com/ITSAAMI/gesturevision-ai): Real-time AI computer vision platform for human detection, face recognition, hand gesture tracking, pose estimation, and 3D particle visualization (Python, FastAPI, React, YOLO, MediaPipe, Three.js).
+- [50+ JavaScript Engineering Projects](https://github.com/ITSAAMI/50-javascript-engineering-projects): Collection of 50+ full-stack, AI, API, SaaS, and automation JavaScript applications.
+- [Code Academy Teaching Resources](https://github.com/ITSAAMI/code-academy-teaching-resources): Web development curriculum and student practice projects for LogicGigs Code Academy.
