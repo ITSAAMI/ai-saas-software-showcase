@@ -9,8 +9,9 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Syed%20Amir%20Hayat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/itsaami)
 [![Email](https://img.shields.io/badge/Email-itsaami42%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:itsaami42@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-%40ITSAAMI-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ITSAAMI)
+[![Hackathon Winner](https://img.shields.io/badge/Hackathon%20Winner-SQLGuard%20AI%20(PKR%201.5%20Lac%2B)-d97706?style=for-the-badge)](products/sqlguard-ai.md)
 
-**[React.js & MERN Stack](#-1-reactjs--mern-stack-applications-mongodb--express--react--nodejs)** · **[MEAN Stack Enterprise](#-2-mean-stack-enterprise-systems-mongodb--express--angular--nodejs)** · **[Cybersecurity & AI Security](#-3-cybersecurity--ai-security-platforms)** · **[Desktop AI Assistants](#-4-desktop-ai-assistants-hybrid-offline--cloud-llms)** · **[Commercial SaaS & POS](#-5-commercial-saas--retail-pos-systems)** · **[EdTech & LMS](#-6-edtech--enterprise-web-platforms)** · **[FAQ](#-frequently-asked-questions)** · **[Contact](#-demos-licensing--custom-development)**
+**[React.js & MERN Stack](#-1-reactjs--mern-stack-applications-mongodb--express--react--nodejs)** · **[MEAN Stack Enterprise](#-2-mean-stack-enterprise-systems-mongodb--express--angular--nodejs)** · **[Cybersecurity & AI Security](#-3-cybersecurity--ai-security-platforms)** · **[Desktop AI Assistants](#-4-desktop-ai-assistants-hybrid-offline--cloud-llms)** · **[Commercial SaaS & POS](#-5-commercial-saas--retail-pos-systems)** · **[EdTech & LMS](#-6-edtech--enterprise-web-platforms)** · **[Architect & Experience](#-lead-architect-experience--hackathon-recognition)** · **[FAQ](#-frequently-asked-questions)** · **[Contact](#-demos-licensing--custom-development)**
 
 </div>
 
@@ -18,7 +19,7 @@
 
 ## About This Product Catalog
 
-Welcome to the official public product catalog and technical showcase for commercial software, **React.js 19 web applications**, **MERN Stack (`MongoDB`, `Express.js`, `React.js`, `Node.js`)** SaaS platforms, **MEAN Stack (`MongoDB`, `Express.js`, `Angular`, `Node.js`)** enterprise ERPs, AI assistants, and cybersecurity systems architected by **Syed Amir Hayat Kakakhel** — System Designer, Full-Stack Software Engineer, Machine Learning Researcher, and Founder & Lead Architect at **LogicGigs** (Pakistan).
+Welcome to the official public product catalog and technical showcase for commercial software, **React.js 19 web applications**, **MERN Stack (`MongoDB`, `Express.js`, `React.js`, `Node.js`)** SaaS platforms, **MEAN Stack (`MongoDB`, `Express.js`, `Angular`, `Node.js`)** enterprise ERPs, AI assistants, and award-winning cybersecurity systems architected by **Syed Amir Hayat Kakakhel** — System Designer, Full-Stack Software Engineer, Machine Learning Researcher, and Founder & Lead Architect at **LogicGigs Pvt. Ltd.** (Pakistan).
 
 > **Note on Source Code Privacy:** Production source code for proprietary and client-deployed systems is maintained in private repositories to safeguard commercial intellectual property. This public repository provides verified architectural specs, live demo links, white-label licensing details, and AI-discoverable documentation ([`llms.txt`](llms.txt)).
 
@@ -28,7 +29,7 @@ Welcome to the official public product catalog and technical showcase for commer
 
 | Product | Stack / Category | Core Technologies | Key Highlights | Demo / Specs |
 | :--- | :--- | :--- | :--- | :--- |
-| **[SQLGuard AI](products/sqlguard-ai.md)** | React 19 + FastAPI AI Security SaaS | `React 19` `TypeScript` `FastAPI` `PostgreSQL` `Expo React Native` | Passive web posture auditing, multi-language SAST (SQLi/secrets), Multi-LLM AI Analyst & Executive PDF Reports | [Live App](https://sqlguard-ai.vercel.app) · [Specs](products/sqlguard-ai.md) |
+| **[SQLGuard AI](products/sqlguard-ai.md)** 🏆 | **Hackathon Winner** · React 19 + FastAPI AI Security SaaS | `React 19` `TypeScript` `FastAPI` `PostgreSQL` `Expo React Native` | **Winner (PKR 150,000+ / 1.5 Lac+ Prize)** — Passive web auditing, multi-language SAST (SQLi/secrets), Multi-LLM AI Analyst & Executive PDF Reports | [Live App](https://sqlguard-ai.vercel.app) · [Specs](products/sqlguard-ai.md) |
 | **[BoxSurprise MERN](products/boxsurprise-mern-referral-saas.md)** | **MERN Stack** Referral & Payout SaaS | `MongoDB` `Express.js` `React 19` `Node.js` `Redux Toolkit` `D3.js` | Interactive D3 referral genealogy tree, earnings wallet, payment proof verification & admin withdrawal console | [Live App](https://boxsurprise-chi.vercel.app) · [Specs](products/boxsurprise-mern-referral-saas.md) |
 | **[OmniCart MERN](products/mern-ecommerce-omni-pos.md)** | **MERN Stack** Multi-Vendor E-Commerce & POS | `MongoDB` `Express.js` `React 19` `Node.js` `Socket.IO` `Stripe` | Multi-vendor marketplace, touch counter POS, atomic stock sync, Stripe/COD & 1-click WhatsApp checkout | [Specs](products/mern-ecommerce-omni-pos.md) · [Inquire](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20want%20a%20demo%20for%20OmniCart%20MERN%20E-Commerce%20%26%20POS.) |
 | **[NexaFlow MERN](products/mern-realtime-crm-collaboration.md)** | **MERN Stack** Real-Time CRM & Workspace | `MongoDB` `Express.js` `React 19` `Node.js` `Socket.IO` `Redis` | Visual Kanban deal pipelines, live WebSocket team chat, milestone tracking, PDF proposals & MRR analytics | [Specs](products/mern-realtime-crm-collaboration.md) · [Inquire](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20want%20details%20for%20NexaFlow%20MERN%20CRM.) |
@@ -90,10 +91,11 @@ Welcome to the official public product catalog and technical showcase for commer
 
 ## 3. Cybersecurity & AI Security Platforms
 
-### SQLGuard AI — AI-Powered Defensive Cybersecurity & SAST Platform (React 19 + FastAPI)
+### SQLGuard AI 🏆 — Hackathon-Winning Defensive Cybersecurity & SAST SaaS (PKR 150,000+ / 1.5 Lac+ Prize)
+- **Award & Recognition:** **Hackathon Winner (PKR 150,000+ / 1.5 Lac+ Cash Prize & Technical Recognition)**
 - **Live Web App:** https://sqlguard-ai.vercel.app
-- **Tech Stack:** React 19, TypeScript, Tailwind CSS v4, Expo React Native, FastAPI, SQLAlchemy, PostgreSQL/Supabase, Bandit, Semgrep, ReportLab
-- **What It Solves:** Non-intrusive passive website posture auditing (HTTPS/TLS, HSTS, CSP, CORS, cookies) and static source code analysis (SQL Injection CWE-89, hardcoded secrets across Python, JS/TS, PHP, Java, SQL) with multi-LLM AI triage and executive PDF reports.
+- **Tech Stack:** React 19, TypeScript, Tailwind CSS v4, Expo React Native, FastAPI, SQLAlchemy, PostgreSQL/Supabase, Bandit, Semgrep, ReportLab (31 passing Pytest cases)
+- **What It Solves:** Strictly defensive, non-intrusive passive website posture auditing (SSRF-hardened HTTPS/TLS, HSTS, CSP, CORS, cookie flags) and non-executing static source code analysis (SQL Injection CWE-89, hardcoded secrets, ZIP-Slip protection across Python, JS/TS, PHP, Java, SQL) — powered by an evidence-grounded multi-LLM AI analyst (Gemini, Groq, OpenRouter, OpenAI + zero-hallucination deterministic fallback), SOC analyst RBAC workflows, and executive PDF reports.
 - **Full Product Sheet:** [products/sqlguard-ai.md](products/sqlguard-ai.md)
 
 ### MHGSM MAXM — Experimental ML Source Code Security Model
@@ -133,6 +135,23 @@ Welcome to the official public product catalog and technical showcase for commer
 - **[Online University Examination Portal & Question Bank](products/northern-university-exam-portal.md)** — PHP 8.2 + MariaDB secure MCQ exam engine with server-clock timers, randomization & teacher review queues.
 - **[LogicGigs Agency Website, Code Academy LMS & Careers Portal](products/logicgigs-platform-lms.md)** — Unified agency site, multi-role LMS, student promotion engine & internal chat.
 - **[Code Academy Digital Certificate Verification Portal](products/code-academy-verification.md)** — Instant QR code credential verification ([Live Portal](https://itsaami.github.io/code-academy-verification/)).
+
+---
+
+## Lead Architect, Experience & Hackathon Recognition
+
+All systems in this catalog are architected and led by **Syed Amir Hayat Kakakhel** (`@ITSAAMI`), bringing **6+ years (2020 – Present)** of full-stack software engineering, commercial ERP/SaaS delivery, and academic computer science instruction:
+
+| Organization | Role | Period | Core Scope |
+| :--- | :--- | :--- | :--- |
+| **LogicGigs Pvt. Ltd., Nowshera** | Founder, System Architect & Lead Software Engineer | 2021 – Present | Commercial POS/ERP products, MERN/MEAN/Laravel SaaS & AI security platforms |
+| **Code Academy (by LogicGigs), Nowshera** | Lead Programming Instructor & Full-Stack Mentor | 2021 – Present | Web Engineering, React/MERN, PHP 8/Laravel, Databases, Cybersecurity & AI bootcamps |
+| **Academic & College CS Faculty** *(incl. Fauji Foundation College & University CS Labs)* | Computer Science Instructor & Lab Lecturer | Academic Terms | Computer Science, Web Tech, Mobile Apps (`React Native`/`Flutter`), OOP & `BlockHack` hackathons |
+| **Global Freelance Engineering (Fiverr Level 2 Seller & Direct Clients)** | Independent Full-Stack Engineer & ERP Consultant | 2020 – Present | **50+ commercial & institutional software systems** delivered worldwide |
+| **Aartech Pvt Ltd, London, UK (Remote)** | Full-Stack Developer & Technical Trainer | Jan 2020 – Oct 2020 | Remote UK full-stack web engineering & developer training |
+| **Mindgigs Pvt Ltd, Peshawar** | Full-Stack Developer & Technical Trainer | Jan 2020 – Oct 2020 | Production PHP/MySQL & JS web apps & junior developer mentorship |
+
+- **🏆 Hackathon Winner (PKR 150,000+ / 1.5 Lac+ Prize):** Won top hackathon honors with **[SQLGuard AI](products/sqlguard-ai.md)** for full-stack defensive web & code security auditing across Web, Mobile, and Cloud API.
 
 ---
 

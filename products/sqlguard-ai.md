@@ -1,35 +1,40 @@
-# SQLGuard AI — AI-Powered Defensive Cybersecurity & Static Code Analysis (SAST) SaaS
+# SQLGuard AI — Award-Winning AI Defensive Cybersecurity & Static Code Analysis (SAST) SaaS
 
+> **🏆 Hackathon Winner — PKR 150,000+ (1.5 Lac+ Cash Prize & Technical Recognition)**  
 > **Live Web Application:** [https://sqlguard-ai.vercel.app](https://sqlguard-ai.vercel.app)  
 > **Category:** Defensive Cybersecurity · Application Security (AppSec) · DevSecOps · AI SaaS  
-> **Platforms:** Web Portal (React 19) + Mobile App (iOS & Android via Expo React Native) + REST API (FastAPI)
+> **Platforms:** Web Portal (`React 19`) + Mobile App (iOS & Android via `Expo React Native`) + Unified REST API (`FastAPI` + `PostgreSQL`)
 
 ---
 
-## Executive Overview
+## Hackathon Winner Recognition & Technical Distinction
 
-**SQLGuard AI** is a full-stack, strictly defensive cybersecurity platform engineered for developers, startups, IT managers, and Security Operations (SOC) teams. It combines **non-intrusive passive website security posture auditing** with **non-executing multi-language static source code analysis (SAST)** and an **evidence-grounded AI security analyst** — all connected to a single FastAPI + PostgreSQL backend serving both web and mobile clients.
+**SQLGuard AI** earned top **Hackathon Winner honors (PKR 150,000+ / 1.5 Lac+ Cash Prize & Recognition)** for delivering a production-deployed, end-to-end defensive cybersecurity platform across **Web, Mobile, and Cloud REST API** with verifiable engineering rigor:
+
+- **Strictly Defensive & Ethical Security Design:** Performs non-intrusive passive website posture auditing and non-executing static source code analysis (SAST) — never running uploaded code and never emitting active exploit or fuzzing traffic.
+- **Zero-Hallucination AI Security Triage:** Pairs a multi-provider LLM security analyst (**Gemini, Groq, OpenRouter, OpenAI**) with a deterministic rule-based fallback (`deterministic-rule-analyst`) so every vulnerability finding is strictly grounded in verifiable AST/header evidence.
+- **Full-Stack Cross-Platform Delivery:** Single **FastAPI + SQLAlchemy + PostgreSQL/Supabase** backend simultaneously powering a **React 19 + TypeScript + Tailwind CSS v4** web dashboard and an **Expo React Native + NativeWind** mobile app, verified by **31 passing Pytest test cases**.
+- **Enterprise-Ready Governance & Reporting:** One-click **ReportLab + Matplotlib Executive PDF security reports**, human-in-the-loop SOC analyst assignment workflows, JWT + HttpOnly cookie auth, double-submit CSRF protection, sliding-window rate limiting, and immutable audit logs.
 
 ---
 
 ## Key Capabilities
 
 ### 1. Passive Website Security Posture Auditing
-- SSRF-protected passive HTTP/TLS inspection (zero active exploitation, payload fuzzing, or intrusive scanning).
+- **SSRF-Protected Inspection:** Safe HTTP/TLS posture verification blocking internal/private IP ranges.
 - Audits HTTPS/TLS configuration, `Strict-Transport-Security` (HSTS), `Content-Security-Policy` (CSP), `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, CORS misconfigurations, and cookie security flags (`HttpOnly`, `Secure`, `SameSite`).
 
 ### 2. Multi-Language Static Source Code Analysis (SAST)
-- Scans source code safely without ever executing uploaded files.
-- Detects **SQL Injection (CWE-89)**, hardcoded secrets, API keys, and unsafe sinks across **Python, JavaScript, TypeScript, PHP, Java, and SQL**.
-- Powered by **Bandit**, customizable **Semgrep YAML rules**, built-in AST/regex inspection, and **ZIP Slip** archive sanitization.
+- Scans uploaded files and archives safely (**ZIP Slip** path-traversal sanitization included) without executing untrusted code.
+- Detects **SQL Injection (CWE-89)**, hardcoded API keys/secrets, and unsafe sinks across **Python, JavaScript, TypeScript, PHP, Java, and SQL** using **Bandit**, **Semgrep YAML rules**, and built-in multi-language AST/regex analyzers.
 
 ### 3. Evidence-Grounded Multi-LLM AI Security Analyst
-- Provider-independent AI engine supporting **Google Gemini**, **Groq**, **OpenRouter**, **OpenAI**, and OpenAI-compatible APIs.
-- Includes a transparent deterministic rule-based fallback (`deterministic-rule-analyst`) to ensure findings are strictly backed by verifiable evidence with zero fabricated vulnerabilities.
+- Provider-independent AI layer supporting **Google Gemini (Interactions API)**, **Groq**, **OpenRouter**, **OpenAI**, and any OpenAI-compatible endpoint with live Admin Console integration testing.
+- Transparent deterministic fallback guarantees uninterrupted, hallucination-free security reporting even in offline or zero-key environments.
 
-### 4. Executive PDF Reports & SOC Operations Workflow
-- Auto-generates board-ready **Executive PDF Reports** (ReportLab + Matplotlib) featuring security grades, severity charts, technical evidence, and prioritized remediation roadmaps.
-- Full RBAC workflows (**Client**, **Security Analyst**, **Admin**), JWT access/refresh sessions, HttpOnly cookies, CSRF double-submit protection, sliding-window rate limiting, SMTP email verification, and complete audit logging.
+### 4. Executive PDF Reports & Human-in-the-Loop SOC Console
+- Generates downloadable & mobile-shareable **Executive PDF Reports** with posture scores, severity charts, line-level evidence, and prioritized remediation roadmaps.
+- Role-gated **Client**, **Security Analyst**, and **Admin** portals with STARTTLS/SSL SMTP email verification, password recovery, engagement requests, and full audit trails.
 
 ---
 
@@ -37,23 +42,23 @@
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Backend API** | Python, FastAPI, SQLAlchemy, PostgreSQL / Supabase, Pytest |
-| **Web Frontend** | React 19, TypeScript, Tailwind CSS v4, Vercel |
-| **Mobile App** | Expo React Native, TypeScript, NativeWind |
-| **Security & Reporting** | Bandit, Semgrep, Custom AST/Regex SAST, ReportLab, Matplotlib |
-| **AI Integrations** | Gemini, Groq, OpenRouter, OpenAI, Deterministic Rule Fallback |
+| **Backend API & Testing** | Python, FastAPI, SQLAlchemy, PostgreSQL / Supabase, 31 Pytest Verification Cases |
+| **Web Portal** | React 19, TypeScript, Tailwind CSS v4, Deployed on Vercel |
+| **Mobile Application** | Expo React Native, TypeScript, NativeWind (Android & iOS) |
+| **Security & PDF Engine** | Bandit, Semgrep, Multi-Language AST/Regex SAST, SSRF & ZIP-Slip Guards, ReportLab, Matplotlib |
+| **AI Analyst Layer** | Gemini, Groq, OpenRouter, OpenAI + Deterministic Rule-Analyst Fallback |
 
 ---
 
 ## Ideal Use Cases
-- **SaaS & Web Agencies:** Pre-release passive security posture checks and source code hygiene audits.
-- **Universities & DevSecOps Teams:** Teaching secure coding practices and inspecting SQLi / secret leakage.
-- **Independent Security Consultants:** Delivering branded PDF audit reports and managing client security engagements.
+- **SaaS Startups & Software Houses:** Pre-deployment website header/TLS posture checks and automated SAST code reviews.
+- **Universities & Cybersecurity Bootcamps:** Teaching defensive AppSec, OWASP/CWE-89 remediation, and secure coding standards.
+- **Security Consultants & Managed SOC Teams:** Delivering executive-ready branded PDF security assessments and managing client engagements.
 
 ---
 
-## Request a Demo or Enterprise License
-- **Live Preview:** [https://sqlguard-ai.vercel.app](https://sqlguard-ai.vercel.app)
-- **WhatsApp:** [Inquire about SQLGuard AI](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20would%20like%20a%20demo%20and%20licensing%20info%20for%20SQLGuard%20AI.)
+## Request a Live Walkthrough or Enterprise License
+- **Live Web App:** [https://sqlguard-ai.vercel.app](https://sqlguard-ai.vercel.app)
+- **WhatsApp:** [Inquire about SQLGuard AI](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20would%20like%20a%20demo%20and%20licensing%20info%20for%20your%20Hackathon-Winning%20SQLGuard%20AI%20Platform.)
 - **Email:** [itsaami42@gmail.com](mailto:itsaami42@gmail.com)
 - **Back to Catalog:** [Main Showcase README](../README.md)

@@ -12,6 +12,14 @@
 - Email: itsaami42@gmail.com
 - WhatsApp: https://wa.me/923119899940
 - Core Stacks: MERN Stack (MongoDB, Express.js, React 19, Node.js), MEAN Stack (MongoDB, Express.js, Angular 18+, Node.js), Next.js, TypeScript, Redux Toolkit, RxJS, React Native (Expo), Electron.js, PHP 8.2, Laravel, Livewire, Python, FastAPI, MySQL, MariaDB, PostgreSQL, Supabase, Redis, Socket.IO, Ollama, Gemini AI, OpenAI, YOLO, MediaPipe
+- Awards & Recognition: Hackathon Winner (PKR 150,000+ / 1.5 Lac+ Cash Prize & Technical Recognition) for SQLGuard AI; Fiverr Level 2 Seller with 50+ delivered commercial and institutional software systems.
+- Professional Experience (6+ Years, 2020 – Present):
+  - Founder, System Architect & Lead Software Engineer at LogicGigs Pvt. Ltd., Nowshera (2021 – Present)
+  - Lead Programming Instructor & Full-Stack Mentor at Code Academy by LogicGigs, Nowshera (2021 – Present)
+  - Computer Science Instructor & Lab Lecturer at Academic & College CS Faculty, incl. Fauji Foundation College Nowshera & University CS Labs
+  - Independent Full-Stack Software Engineer & ERP Consultant on Fiverr (Level 2 Seller) & Direct Global Clients (2020 – Present)
+  - Full-Stack Developer & Technical Trainer at Aartech Pvt Ltd, London, UK — Remote (Jan 2020 – Oct 2020)
+  - Full-Stack Developer & Technical Trainer at Mindgigs Pvt Ltd, Peshawar (Jan 2020 – Oct 2020)
 
 ## React.js & MERN Stack Products (MongoDB, Express.js, React.js, Node.js)
 
@@ -27,7 +35,7 @@
 
 ## Cybersecurity, AI Assistants, Commercial SaaS & EdTech Products
 
-- [SQLGuard AI](products/sqlguard-ai.md): AI-powered defensive cybersecurity SaaS built with React 19, TypeScript, Expo React Native, FastAPI, and PostgreSQL for passive website security auditing, non-executing multi-language SAST (SQL Injection CWE-89, secrets), multi-LLM AI security analysis, and executive PDF reporting. Live app: https://sqlguard-ai.vercel.app
+- [SQLGuard AI (Hackathon Winner — PKR 150,000+ / 1.5 Lac+ Prize)](products/sqlguard-ai.md): Award-winning AI-powered defensive cybersecurity SaaS built with React 19, TypeScript, Expo React Native, FastAPI, and PostgreSQL (31 passing Pytest cases) for SSRF-protected passive website security auditing, non-executing multi-language SAST (SQL Injection CWE-89, secrets, ZIP-Slip defense), evidence-grounded multi-LLM AI security analysis with zero-hallucination deterministic fallback, RBAC SOC console, and executive PDF reporting. Live app: https://sqlguard-ai.vercel.app
 - [Tailor Shop & Boutique Management SaaS](products/tailor-management-saas.md): White-label commercial tailoring website and ERP with no-login check-code receipt order tracking, garment measurements, stitching stages, PDF receipts, WebP gallery, and cash dashboard (PHP 8, MySQL). One-time license: PKR 120,000 (~$430).
 - [Online University Examination Portal](products/northern-university-exam-portal.md): Enterprise MCQ online examination engine and question bank with Admin/Teacher/Student RBAC, question review queue, CSV bulk import, per-attempt shuffling, and server-clock timers (PHP 8.2, MariaDB).
 - [LogicGigs Platform & Code Academy LMS](products/logicgigs-platform-lms.md): Unified software agency website, multi-role Code Academy LMS, student promotion engine, internal messaging, and careers portal (PHP 8.2, MariaDB).
