@@ -5,6 +5,7 @@
 ### Production-Ready Commercial Software, Full-Stack MERN & MEAN Applications, React.js Portals, AI Assistants, Cybersecurity SaaS & EdTech Systems by **Syed Amir Hayat Kakakhel** (*LogicGigs*)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-syedamir.com-0f172a?style=for-the-badge&logo=google-chrome&logoColor=white)](https://syedamir.com/)
+[![LogicGigs](https://img.shields.io/badge/Company-logicgigs.com-2563eb?style=for-the-badge&logo=Safari&logoColor=white)](https://logicgigs.com/)
 [![WhatsApp](https://img.shields.io/badge/Book%20a%20Demo-WhatsApp-16a34a?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20found%20your%20AI%2C%20MERN%2FMEAN%20%26%20SaaS%20Software%20Showcase%20on%20GitHub%20and%20would%20like%20to%20request%20a%20demo.)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Syed%20Amir%20Hayat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/itsaami)
 [![Email](https://img.shields.io/badge/Email-itsaami42%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:itsaami42@gmail.com)
@@ -140,25 +141,31 @@ Welcome to the official public product catalog and technical showcase for commer
 
 ## Lead Architect, Experience & Hackathon Recognition
 
-All systems in this catalog are architected and led by **Syed Amir Hayat Kakakhel** (`@ITSAAMI`), bringing **6+ years (2020 – Present)** of full-stack software engineering, commercial ERP/SaaS delivery, and academic computer science instruction:
+All systems in this catalog are architected and led by **Syed Amir Hayat Kakakhel** (`@ITSAAMI`), bringing **6+ years (2020 – Present)** of full-stack software engineering, commercial ERP/SaaS delivery, and university-level computer science instruction in **Nowshera, Khyber Pakhtunkhwa, Pakistan**:
 
 | Organization | Role | Period | Core Scope |
 | :--- | :--- | :--- | :--- |
-| **LogicGigs Pvt. Ltd., Nowshera** | Founder, System Architect & Lead Software Engineer | 2021 – Present | Commercial POS/ERP products, MERN/MEAN/Laravel SaaS & AI security platforms |
-| **Code Academy (by LogicGigs), Nowshera** | Lead Programming Instructor & Full-Stack Mentor | 2021 – Present | Web Engineering, React/MERN, PHP 8/Laravel, Databases, Cybersecurity & AI bootcamps |
-| **Academic & College CS Faculty** *(incl. Fauji Foundation College & University CS Labs)* | Computer Science Instructor & Lab Lecturer | Academic Terms | Computer Science, Web Tech, Mobile Apps (`React Native`/`Flutter`), OOP & `BlockHack` hackathons |
+| **[LogicGigs Software Solutions](https://logicgigs.com/), Nowshera** | Founder, System Architect & Lead Software Engineer | 2021 – Present | Commercial POS/ERP products, MERN/MEAN/Laravel SaaS, AI integration & business process automation |
+| **Northern University, Nowshera** | Lecturer — Department of Computer Science | Present | Teaching Computer Science & programming subjects, practical labs, assessments & student software supervision |
+| **Northern University — Online & Distance Learning (ODL)** | Assistant Editor & Digital Learning Operations | Present | Institutional student email & account lifecycle management, advisor coordination & digital learning operations |
+| **Code Academy (by LogicGigs), Nowshera** | Lead Programming Instructor & Full-Stack Mentor | 2021 – Present | Trained **200+ students across multiple cohorts** in Web Engineering, React/MERN, PHP 8/Laravel & Agentic AI productivity |
+| **Fauji Foundation College, Nowshera** | Computer Science Teacher | Prior Academic Tenure | Computer Science foundations, structured programming (`C / C++`) & laboratory instruction |
 | **Global Freelance Engineering (Fiverr Level 2 Seller & Direct Clients)** | Independent Full-Stack Engineer & ERP Consultant | 2020 – Present | **50+ commercial & institutional software systems** delivered worldwide |
 | **Aartech Pvt Ltd, London, UK (Remote)** | Full-Stack Developer & Technical Trainer | Jan 2020 – Oct 2020 | Remote UK full-stack web engineering & developer training |
 | **Mindgigs Pvt Ltd, Peshawar** | Full-Stack Developer & Technical Trainer | Jan 2020 – Oct 2020 | Production PHP/MySQL & JS web apps & junior developer mentorship |
 
+- **Academic Background:** **MS in Computer Science (MSCS)** *(In Progress — Northern University, Nowshera; Research in Advanced ML, Deep Learning, Neural Networks & AppSec/IoT Cybersecurity)* · **BS in Computer Science (BSCS)** *(Abdul Wali Khan University Mardan — AWKUM)*.
 - **🏆 Hackathon Winner (PKR 150,000+ / 1.5 Lac+ Prize):** Won top hackathon honors with **[SQLGuard AI](products/sqlguard-ai.md)** for full-stack defensive web & code security auditing across Web, Mobile, and Cloud API.
 
 ---
 
 ## Frequently Asked Questions
 
+### Do you build custom Agentic AI apps, LLM integrations, and AI business automation?
+Yes. **LogicGigs Software Solutions** builds production **Agentic AI workflows**, **Generative AI & RAG copilots** (Google Gemini, OpenAI, Groq, OpenRouter, and offline local **Ollama** LLMs), **AI-assisted business & office automation**, **Computer Vision pipelines (`YOLO`, `MediaPipe`)**, and **AI-augmented security tools** integrated into existing web, mobile, and desktop business systems.
+
 ### Do you build custom MERN Stack, MEAN Stack, and React.js applications?
-Yes. **LogicGigs** specializes in production **React.js 19 / Next.js**, **MERN Stack (`MongoDB`, `Express.js`, `React`, `Node.js`)**, and **MEAN Stack (`MongoDB`, `Express.js`, `Angular 18+`, `Node.js`)** engineering — as well as **PHP 8 / Laravel / Livewire**, **Python / FastAPI**, **React Native (Expo)**, and **Electron.js** desktop apps.
+Yes. **LogicGigs** specializes in production **React.js 19 / Next.js**, **MERN Stack (`MongoDB`, `Express.js`, `React`, `Node.js`)**, and **MEAN Stack (`MongoDB`, `Express.js`, `Angular 18+`, `Node.js`)** engineering — as well as **PHP 8 / Laravel / Livewire**, **Python / FastAPI / Django / Flask**, **React Native (Expo)**, and **Electron.js** desktop apps.
 
 ### When do you recommend MERN Stack vs. MEAN Stack?
 - **MERN Stack (React.js):** Best for high-interactivity SaaS products, customer-facing e-commerce storefronts, real-time collaborative workspaces, custom analytics dashboards, and shared web + React Native ecosystems.
@@ -174,8 +181,9 @@ Yes. Ready-made commercial systems (E-Commerce & POS, Hospital/Clinic ERP, Multi
 | Channel | Direct Link |
 | :--- | :--- |
 | **WhatsApp (Fastest Response)** | [+92 311 9899940](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20would%20like%20to%20discuss%20a%20React%2C%20MERN%2C%20MEAN%2C%20or%20AI%20software%20project.) |
+| **Company Website (LogicGigs)** | [logicgigs.com](https://logicgigs.com/) · [logicgigs.com/syedamir](https://logicgigs.com/syedamir) |
+| **Personal Portfolio** | [syedamir.com](https://syedamir.com/) |
 | **Email** | [itsaami42@gmail.com](mailto:itsaami42@gmail.com) |
-| **Official Portfolio** | [syedamir.com](https://syedamir.com/) |
 | **LinkedIn** | [linkedin.com/in/itsaami](https://linkedin.com/in/itsaami) |
 | **GitHub Profile** | [github.com/ITSAAMI](https://github.com/ITSAAMI) |
 | **Machine-Readable AI Index** | [llms.txt](llms.txt) |
@@ -183,5 +191,5 @@ Yes. Ready-made commercial systems (E-Commerce & POS, Hospital/Clinic ERP, Multi
 ---
 
 <div align="center">
-<sub>&copy; 2026 Syed Amir Hayat Kakakhel · LogicGigs · All Proprietary Rights Reserved</sub>
+<sub>&copy; 2026 Syed Amir Hayat Kakakhel · LogicGigs Software Solutions · All Proprietary Rights Reserved</sub>
 </div>
